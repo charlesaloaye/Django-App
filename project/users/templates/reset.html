@@ -1,0 +1,15 @@
+{% extends 'layout.html' %}
+
+{% block title %}
+  Reset Your Account
+{% endblock %}
+
+{% block content %}
+  <h1 class="text-xl font-bold">Reset Your Account</h1>
+
+  <hr />
+  <p>
+    Remembered your password?
+    <a href="{% url 'users:login' %}" class="text-blue-500 font-bold">Login</a>
+  </p>
+{% endblock %}
